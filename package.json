@@ -15,7 +15,8 @@
     "db:pull": "drizzle-kit pull",
     "db:check": "drizzle-kit check",
     "db:up": "drizzle-kit up",
-    "test": "export PLAYWRIGHT=True && pnpm exec playwright test"
+    "test": "pnpm test:unit && export PLAYWRIGHT=True && pnpm exec playwright test",
+    "test:unit": "playwright test --config tests/unit/playwright.config.ts"
   },
   "dependencies": {
     "@ai-sdk/gateway": "^1.0.15",
